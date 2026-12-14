@@ -1,0 +1,111 @@
+{
+  "status": "ok",
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "country_code": "in",
+    "seniority": null,
+    "work_mode": null,
+    "currency": "INR",
+    "notes": null
+  },
+  "summary": "The market for Data Analyst roles in Bangalore shows active recruitment with multiple employers seeking talent. Most postings are very recent, indicating ongoing hiring demand for professionals with core technical skills.",
+  "insights": [
+    {
+      "id": "demand",
+      "text": "30 relevant postings were found across 26 employers; the median posting is 7.8 days old and 93% were posted in the last 14 days.",
+      "confidence": "High",
+      "n_postings": 30
+    },
+    {
+      "id": "employers",
+      "text": "Top hiring employers by number of postings: Eurofins GSC IT DC (2), Euromonitor (2), Smiths Detection (2), Target (2), 7-Eleven Global Solution Center – India (1).",
+      "confidence": "High",
+      "n_postings": 30
+    },
+    {
+      "id": "salary",
+      "text": "Median annual pay is INR 1,450,000 (range INR 600,000 to INR 1,600,000; too few postings for quartiles), from 3 postings that disclose pay.",
+      "confidence": "Low",
+      "n_postings": 3
+    },
+    {
+      "id": "disclosure",
+      "text": "10% of relevant postings disclose pay (3 of 30).",
+      "confidence": "High",
+      "n_postings": 30
+    },
+    {
+      "id": "skill_1",
+      "text": "SQL is requested in 3 of 30 postings (10%).",
+      "confidence": "Low",
+      "n_postings": 3
+    },
+    {
+      "id": "skill_2",
+      "text": "Power BI is requested in 2 of 30 postings (7%).",
+      "confidence": "Low",
+      "n_postings": 2
+    },
+    {
+      "id": "skill_3",
+      "text": "Azure is requested in 1 of 30 postings (3%).",
+      "confidence": "Low",
+      "n_postings": 1
+    },
+    {
+      "id": "skill_4",
+      "text": "Data Modeling is requested in 1 of 30 postings (3%).",
+      "confidence": "Low",
+      "n_postings": 1
+    },
+    {
+      "id": "skill_5",
+      "text": "Data Warehousing is requested in 1 of 30 postings (3%).",
+      "confidence": "Low",
+      "n_postings": 1
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": {
+      "currency": "INR",
+      "period": "year",
+      "low": 600000.0,
+      "median": 1450000.0,
+      "high": 1600000.0,
+      "n_postings": 3
+    },
+    "lead_skills": [
+      "SQL",
+      "Power BI",
+      "Azure",
+      "Data Modeling",
+      "Data Warehousing",
+      "DAX"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "With 30 postings across 26 employers and 93% posted in the last 14 days, many employers are actively hiring for this profile."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 158,
+    "postings_analysed": 30,
+    "search_rounds": 1,
+    "assumptions": [
+      "Assumed India as the country for Bangalore"
+    ],
+    "warnings": [],
+    "events": [
+      "Request received: role='Data Analyst', location='Bangalore'",
+      "Search plan: titles=['Data Analyst', 'Business Data Analyst', 'Junior Data Analyst', 'Data Analytics Specialist'], location='Bangalore', country=in, last 30 days",
+      "Fetch round 1: 4 search call(s), 158 new unique posting(s)",
+      "67 postings split into 2 batch(es) of up to 40",
+      "Batch 1: analysed 40 of 40 postings",
+      "Batch 2: analysed 27 of 27 postings",
+      "Analysed 67 postings; 30 confirmed relevant, 37 dropped as not relevant"
+    ]
+  }
+}

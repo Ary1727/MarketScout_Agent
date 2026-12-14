@@ -1,0 +1,121 @@
+{
+  "status": "ok",
+  "request": {
+    "role": "Civil Engineer",
+    "location": "Austin",
+    "country_code": "us",
+    "seniority": null,
+    "work_mode": null,
+    "currency": "USD",
+    "notes": null
+  },
+  "summary": "The Civil Engineer market in Austin shows active recruitment with multiple employers competing for talent. Median annual pay is established at USD 112,500 based on the majority of disclosing postings.",
+  "insights": [
+    {
+      "id": "demand",
+      "text": "A total of 21 relevant postings were found across 12 employers; the median posting is 9.5 days old and 86% were posted in the last 14 days.",
+      "confidence": "Medium",
+      "n_postings": 21
+    },
+    {
+      "id": "employers",
+      "text": "Top hiring employers by number of postings are Gpac with 8, ANS with 2, TerraFirma with 2, AECOM with 1, and CDM Smith with 1.",
+      "confidence": "Medium",
+      "n_postings": 21
+    },
+    {
+      "id": "salary",
+      "text": "Median annual pay is USD 112,500 with the middle 50% ranging from USD 105,000 to USD 125,000, derived from 13 postings that disclose pay.",
+      "confidence": "Medium",
+      "n_postings": 13
+    },
+    {
+      "id": "disclosure",
+      "text": "Pay is disclosed in 62% of relevant postings, corresponding to 13 of 21.",
+      "confidence": "Medium",
+      "n_postings": 21
+    },
+    {
+      "id": "skill_1",
+      "text": "Professional Engineer is requested in 4 of 21 postings, which is 19%.",
+      "confidence": "Low",
+      "n_postings": 4
+    },
+    {
+      "id": "skill_2",
+      "text": "3D models is requested in 2 of 21 postings, representing 10%.",
+      "confidence": "Low",
+      "n_postings": 2
+    },
+    {
+      "id": "skill_3",
+      "text": "Drainage Design is requested in 1 of 21 postings, accounting for 5%.",
+      "confidence": "Low",
+      "n_postings": 1
+    },
+    {
+      "id": "skill_4",
+      "text": "GIS is requested in 1 of 21 postings, making up 5%.",
+      "confidence": "Low",
+      "n_postings": 1
+    },
+    {
+      "id": "skill_5",
+      "text": "Hydraulic Modeling is requested in 1 of 21 postings, totaling 5%.",
+      "confidence": "Low",
+      "n_postings": 1
+    }
+  ],
+  "recommendations": {
+    "job_title": "Civil Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "low": 105000.0,
+      "median": 112500.0,
+      "high": 125000.0,
+      "n_postings": 13
+    },
+    "lead_skills": [
+      "Professional Engineer",
+      "3D models",
+      "Drainage Design",
+      "GIS",
+      "Hydraulic Modeling",
+      "Pipeline Design"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "There are 12 employers competing across 21 postings with 86% posted in the last 14 days, pointing to an active and competitive market."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "What type of engineer are you looking for (e.g., Software, Civil, Mechanical)?",
+        "answer": "Civil"
+      },
+      {
+        "question": "Which city in Texas would you like to search in?",
+        "answer": "austin"
+      }
+    ],
+    "postings_fetched": 154,
+    "postings_analysed": 21,
+    "search_rounds": 1,
+    "assumptions": [
+      "Assumed United States for Texas"
+    ],
+    "warnings": [],
+    "events": [
+      "Request received: role='Engineer', location='Texas'",
+      "Clarification needed (2 questions)",
+      "User answered 2 clarifying question(s)",
+      "Search plan: titles=['Civil Engineer', 'Project Civil Engineer', 'Site Civil Engineer', 'Municipal Civil Engineer'], location='Austin', country=us, last 30 days",
+      "Fetch round 1: 4 search call(s), 154 new unique posting(s)",
+      "30 postings split into 1 batch(es) of up to 40",
+      "Batch 1: analysed 30 of 30 postings",
+      "Analysed 30 postings; 21 confirmed relevant, 9 dropped as not relevant"
+    ]
+  }
+}

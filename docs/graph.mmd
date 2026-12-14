@@ -1,0 +1,38 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake(intake)
+	clarify_check(clarify_check)
+	ask_user(ask_user)
+	plan_search(plan_search)
+	fetch_postings(fetch_postings)
+	broaden_search(broaden_search)
+	plan_batches(plan_batches)
+	analyse_batch(analyse_batch)
+	aggregate(aggregate)
+	write_brief(write_brief)
+	approve_plan(approve_plan)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake;
+	aggregate --> write_brief;
+	analyse_batch --> aggregate;
+	approve_plan --> fetch_postings;
+	ask_user --> clarify_check;
+	broaden_search --> fetch_postings;
+	clarify_check -.-> ask_user;
+	clarify_check -.-> plan_search;
+	fetch_postings -.-> broaden_search;
+	fetch_postings -.-> plan_batches;
+	intake --> clarify_check;
+	plan_batches -.-> aggregate;
+	plan_batches -.-> analyse_batch;
+	plan_search -.-> approve_plan;
+	plan_search -.-> plan_batches;
+	write_brief --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

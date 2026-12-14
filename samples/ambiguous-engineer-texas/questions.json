@@ -1,0 +1,22 @@
+{
+  "pauses": [
+    {
+      "type": "clarify",
+      "questions": [
+        "What type of engineer are you looking for (e.g., Software, Civil, Mechanical)?",
+        "Which city in Texas would you like to search in?"
+      ],
+      "round": 1
+    }
+  ],
+  "answers": [
+    {
+      "question": "What type of engineer are you looking for (e.g., Software, Civil, Mechanical)?",
+      "answer": "Civil"
+    },
+    {
+      "question": "Which city in Texas would you like to search in?",
+      "answer": "austin"
+    }
+  ]
+}
