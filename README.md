@@ -1,4 +1,4 @@
-# Talent Market Scout
+# Market Scout Agent
 
 A human-in-the-loop agent built with LangGraph and LangChain. It takes a hiring request (role, location, optional details), asks the user to clarify if needed, fetches real job postings from the Adzuna API, and writes a market brief: demand, pay, skills, recommendations and a hiring outlook. Every number in the brief is computed in code from the postings it fetched.
 
